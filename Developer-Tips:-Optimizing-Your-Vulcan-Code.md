@@ -8,7 +8,7 @@ The DataLoader, part of PyTorch's utils.data module, is an incredibly powerful t
 
 # Other tips and tricks
 
-1. If you have a consistent input size (i.e. not variable sentence length or input images) then you can set
+1. If you have a consistent input size (i.e. not variable sentence length or input images) AND no need for determinacy then you can set
 
 `torch.backends.cudnn.benchmark = True`
 

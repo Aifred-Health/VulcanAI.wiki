@@ -1,1 +1,7 @@
 For future optimization regarding data transfer when using DataParallel https://discuss.pytorch.org/t/how-to-prefetch-data-when-processing-with-gpu/548/19 
+
+
+
+Determinism
+https://github.com/pytorch/pytorch/issues/18412 
+https://github.com/pytorch/pytorch/issues/15359

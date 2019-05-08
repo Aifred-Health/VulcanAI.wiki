@@ -5,3 +5,6 @@ For future optimization regarding data transfer when using DataParallel https://
 Determinism
 https://github.com/pytorch/pytorch/issues/18412 
 https://github.com/pytorch/pytorch/issues/15359
+
+
+Tensors must be created on the correct device, as noted in 1.1.0

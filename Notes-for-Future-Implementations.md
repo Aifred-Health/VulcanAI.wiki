@@ -8,3 +8,6 @@ https://github.com/pytorch/pytorch/issues/15359
 
 
 Tensors must be created on the correct device, as noted in 1.1.0 https://github.com/pytorch/pytorch/releases
+
+we can now use modelparallel
+https://pytorch.org/tutorials/intermediate/model_parallel_tutorial.html

@@ -1,3 +1,5 @@
+Version 1.0.1 cannot be used again as it was deleted from pypi
+
 For future optimization regarding data transfer when using DataParallel https://discuss.pytorch.org/t/how-to-prefetch-data-when-processing-with-gpu/548/19 
 
 
